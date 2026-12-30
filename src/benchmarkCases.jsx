@@ -21,7 +21,7 @@ export const benchmarkCases = [
     id: "case-03",
     category: "color-contrast",
     render: () => (
-      <button style={{ color: "#ffff66", background: "#ffffff" }}>
+      <button style={{ color: "#666600", background: "#ffffff" }}>
         Yellow on white
       </button>
     ),
