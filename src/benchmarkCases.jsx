@@ -80,17 +80,29 @@ export const benchmarkCases = [
   {
     id: "case-11",
     category: "button-name",
-    render: () => <button>🔍</button>,
+    render: () => (
+      <button>
+        <span aria-hidden="true">🔍</span>
+      </button>
+    ),
   },
   {
     id: "case-12",
     category: "button-name",
-    render: () => <button>✕</button>,
+    render: () => (
+      <button>
+        <span aria-hidden="true">✕</span>
+      </button>
+    ),
   },
   {
     id: "case-13",
     category: "button-name",
-    render: () => <button>➤</button>,
+    render: () => (
+      <button>
+        <span aria-hidden="true">➤</span>
+      </button>
+    ),
   },
   {
     id: "case-14",
@@ -123,14 +135,19 @@ export const benchmarkCases = [
   {
     id: "case-18",
     category: "link-name",
-    render: () => <a href="#">➤</a>,
+    render: () => (
+      <a href="#">
+        <span aria-hidden="true">➤</span>
+      </a>
+    ),
   },
   {
     id: "case-19",
     category: "label",
     render: () => (
       <form>
-        <input type="text" placeholder="Your name" />
+        <span>Your name</span>
+        <input type="text" />
       </form>
     ),
   },
@@ -139,7 +156,8 @@ export const benchmarkCases = [
     category: "label",
     render: () => (
       <form>
-        <input type="email" placeholder="you@example.com" />
+        <span>Email address</span>
+        <input type="email" />
       </form>
     ),
   },
